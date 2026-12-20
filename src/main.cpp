@@ -16,7 +16,7 @@ int main(int argc, char* argv[]){
         a = std::stoi(argv[1]);
         b = std::stoi(argv[2]);
     } catch (...) {
-        std::cerr << "gay";
+        std::cerr << "Error:Failed to convert to int";
         return 1;
     }
     
